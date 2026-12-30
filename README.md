@@ -31,6 +31,6 @@ The samples are for reading: they depend on other parts of the game. Comments ar
 
 About 135 active scripts and 22,000 lines of Luau: match flow, combat checks on the server, saving, matchmaking, shop and rewards on the server; camera, effects, input and all windows on the client.
 
-The code was written together with an AI assistant (Claude), working inside Roblox Studio.
+Game idea, design decisions and play testing are mine. I wrote the code together with an AI assistant (Claude), working inside Roblox Studio.
 
 © 2026 SRTK GAMES. All rights reserved: the code and art here are for viewing only.
